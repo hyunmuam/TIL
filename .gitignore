@@ -1,0 +1,8 @@
+# ── Obsidian 기기별 상태 ──
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# ── OS / 에디터 ──
+.DS_Store
