@@ -1,24 +1,32 @@
----
-date:
-category:
+<%*
+const categories = ["java", "spring", "db", "cs", "algo"];
+const category = await tp.system.suggester(categories, categories, false, "분야를 선택하세요");
+const topic = await tp.system.prompt("주제 한 줄 제목");
+const date = tp.date.now("YYYY-MM-DD");
+await tp.file.move(`10_TIL/${date} ${topic}`);
+tR += `---
+date: ${date}
+category: ${category}
 tags: []
 status: draft
 ---
-# 주제 한 줄 제목
-## 한 줄 요약
+# ${topic}
+## TL;DR
 
-## 배경 / 왜 필요한가
+## Why It Matters
 
-## 핵심 내용
+## Key Concepts
 
-## 직접 해본 것 (코드, 쿼리, 실험 결과)
+## Hands-on
 
-## 헷갈린 점 / 아직 모르는 것
+## Open Questions
 
-## 면접 질문
+## Interview Q&A
 - Q.
-- A. (자료 덮고 내 말로 2~3문장)
+- A.
 
-## 연결
-- 관련 노트: [[ ]]
-- 참고:
+## Links
+- Related: [[ ]]
+- References:
+`;
+%>

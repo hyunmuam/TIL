@@ -3,5 +3,6 @@
   "newFileLocation": "folder",
   "newFileFolderPath": "00_Inbox",
   "attachmentFolderPath": "attachments",
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "showInlineTitle": false
 }

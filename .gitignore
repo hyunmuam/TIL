@@ -6,3 +6,8 @@
 
 # ── OS / 에디터 ──
 .DS_Store
+
+# 플러그인
+.obsidian/plugins/*/main.js
+.obsidian/plugins/*/manifest.json
+.obsidian/plugins/*/styles.css
